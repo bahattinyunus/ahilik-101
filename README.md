@@ -184,3 +184,7 @@ Ahilik felsefesi paylaştıkça çoğalan bir hazinedir. Akademik makaleler, mod
 ## 📄 Lisans
 
 Bu akademi içeriği ve araştırmalar **MIT Lisansı** ile açık kaynak olarak sunulmaktadır. Ticaretin sadece bir hesap cüzdanı değil, bir karakter imtihanı olduğuna inanan herkes bu bilgileri özgürce kullanabilir ve geliştirebilir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
