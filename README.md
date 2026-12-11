@@ -1,190 +1,176 @@
-# 🏛️ Ahilik Akademisi: Ticaret Ahlakı, Ekonomi Politiği ve İş Felsefesi
+<div align="center">
+  <img src="./figures/banner.png" alt="Agronav Banner" width="100%">
+  
+  # Agronav
+  
+  **Autonomous Navigation Framework for Agricultural Robots and Vehicles using Semantic Segmentation and Semantic Line Detection**
 
-**Fütüvvet Ruhu, Meslek Etiği, Sosyal Ekonomi ve Sürdürülebilir Ticaret Üzerine Kapsamlı Açık Kaynak Kılavuzu**
+  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+  [![Python 3.8](https://img.shields.io/badge/python-3.8-blue.svg)](https://www.python.org/downloads/release/python-380/)
+  [![Framework](https://img.shields.io/badge/Framework-PyTorch-red.svg)](https://pytorch.org/)
+  [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
-![Ahilik Akademisi Banner](assets/banner.png)
-
-`ahilik-akademisi` reposuna hoş geldiniz. Bu depo, 13. yüzyıl Anadolu'sunda Ahi Evran önderliğinde kurumsallaşan ve yüzyıllar boyunca sosyo-ekonomik hayatın omurgasını oluşturan **Ahilik** felsefesini, modern dünyanın iş dinamikleriyle sentezleyerek inceleyen açık kaynaklı bir araştırma ve eğitim merkezidir.
-
----
-
-## 👁️ Vizyon 2071: "Gelenekten Geleceğe İnsani Ekonomi"
-
-![Digital Ahilik Vizyonu](assets/digital-ahi.png)
-
-Vizyonumuz, Ahilik felsefesini tarihsel bir nostalji olmaktan çıkarıp; **Yapay Zeka**, **Blokzinciri** ve **Sürdürülebilir Sanayi** çağında küresel bir iş etiği standardı haline getirmektir. İnsanın teknolojiye kul olduğu değil, teknolojinin insanın kemalatına (olgunlaşmasına) hizmet ettiği, kâr hırsının yerini "teavün" (yardımlaşma) ruhuna bıraktığı adil bir ekonomik nizam hayal ediyoruz.
+</div>
 
 ---
 
-## 📜 Ahiliğin Kökleri: Fütüvvetname ve İnsan İnşası
+## 📖 Overview
 
-Ahilik, köklerini İslam'ın "Fütüvvet" (gençlik, yiğitlik, diğerkâmlık, cömertlik) anlayından alır ve bu felsefeyi Türk-İslam senteziyle pratik bir sosyo-ekonomik modele dönüştürür. 
+Agronav is a robust framework designed for autonomous navigation in agricultural environments. It leverages state-of-the-art computer vision techniques to enable robots to navigate crop rows effectively.
 
-Sistemin anayasası niteliğindeki **Fütüvvetnameler**, bir esnafın sadece nasıl ticaret yapacağını değil; nasıl oturup kalkacağını, komşusuyla nasıl konuşacağını, yoksula nasıl davranacağını belirleyen kapsamlı ahlak ve görgü kuralları bütünüdür. Ahilik felsefesi, **Homo Economicus** (sadece kendi çıkarını maksimize etmeye çalışan bencil insan) modelini reddeder; yerine **Homo Islamicus/Ahi** (kendi kazanırken toplumun da kazanmasını, adaleti ve dengeyi gözeten insan) modelini inşa eder. 
+*   **Semantic Segmentation**: Uses [MMSegmentation](https://github.com/open-mmlab/mmsegmentation) to identify crop rows and traversable areas.
+*   **Line Detection**: Utilizes [Deep Hough Transform](https://github.com/Hanqer/deep-hough-transform) for precise semantic line detection to guide the vehicle.
 
-### Fütüvvetnameden 7 Temel İlke:
-1.  **Elini Açık Tut:** Cömertlik ve paylaşım.
-2.  **Sofranı Açık Tut:** Misafirperverlik.
-3.  **Kapını Açık Tut:** Yardımseverlik.
-4.  **Gözünü Bağla:** Başkalarının ayıbını görme.
-5.  **Dilini Bağla:** Kötü söz söyleme, gıybet etme.
-6.  **Belini Bağla:** Nefsine hakim ol.
-7.  **Haramdan Uzak Dur:** Emeğinle kazan.
+This work was presented at the **4th International Workshop on AGRICULTURE-VISION: CHALLENGES & OPPORTUNITIES FOR COMPUTER VISION IN AGRICULTURE** at CVPR 2023.
 
----
-
-## ⚖️ Ahiliğin Sosyo-Ekonomik Mimarisi (Pazar Regülasyonları)
-
-Ahilik, serbest piyasanın vahşileşmesini ve tekelleşmeyi önlemek için kusursuz çalışan otokontrol mekanizmaları kurmuştur:
-
-### 1. Gedik Sistemi (Pazar Doygunluğu ve İstihdam Kontrolü)
-Gedik, bir bölgede belirli bir mesleği icra etme yetkisi ve kotalandırılmasıdır. Bir şehirde kaç fırın, kaç demirci olacağı, o şehrin nüfusuna ve ihtiyacına göre belirlenir. Amaç, gereksiz rekabetle esnafın birbirini iflasa sürüklemesini engellemek ve kaliteyi düşürecek fiyat savaşlarının önüne geçmektir. Yeni bir dükkan açılabilmesi için, nüfusun artması veya bir ustanın vefat etmesi (gediğin boşalması) gerekir.
-
-### 2. Narh Sistemi (Fiyat ve Enflasyon Kontrolü)
-Ahilikte malın fiyatı, serbest piyasanın acımasız dalgalanmalarına terk edilmez. Hammadde maliyeti, ustanın emeği ve makul bir kâr payı (genellikle %10-15 civarı) hesaplanarak malın satılabileceği tavan fiyat (Narh) belirlenir. Bu, hem üreticiyi zarardan hem de tüketiciyi fahiş fiyattan (karaborsacılıktan) koruyan mükemmel bir dengedir.
-
-### 3. Orta Sandığı (Teavün / Yardımlaşma Fonu)
-Modern kredi kooperatiflerinin ve işsizlik sigortasının atasıdır. Her esnaf, kazancının bir kısmını (genellikle binde birini) Orta Sandığı'na bağışlar. Bu fonda biriken para;
-* Dükkanı yanan veya batan esnafa faizsiz veya hibe olarak verilir.
-* Hammadde alımında sıkıntı çekenlere destek olunur.
-* Vefat eden esnafın ailesine bakılır.
-* Çıraklıktan kalfalığa geçen gençlere dükkan açma sermayesi sağlanır.
-
----
-
-## 👩‍🏭 Dünyanın İlk Kadın Kooperatifi: Bacıyan-ı Rum
-
-Ahilik sadece erkek egemen bir yapı değildir. Ahi Evran'ın eşi **Fatma Bacı** tarafından kurulan **Bacıyan-ı Rum** (Anadolu Bacıları), dünyanın bilinen en eski kadın teşkilatlanmasıdır. 
-Kadınlar dokumacılık, çadır yapımı, keçecilik gibi alanlarda üretime katılmış, hem ekonomik bağımsızlıklarını kazanmış hem de ordunun ve toplumun ihtiyaçlarını karşılamışlardır. Bu yapı, kadının ticaretteki yerinin yüzyıllar öncesinden ne kadar sağlam temellere oturtulduğunun en büyük kanıtıdır.
-
----
-
-## 🎓 Hiyerarşi, Eğitim ve Şed Kuşanma Ritüeli
-
-Ahilikte mesleki eğitim, katı ve sabır gerektiren bir süreçtir. "İnsan inşası" şu aşamalardan geçer:
-
-1.  **Yamak (Hazırlık):** Genellikle 10 yaşlarında başlar. Ustasına saygıyı, dükkan adabını ve temizliği öğrenir. Karakter testinden geçer.
-2.  **Çırak:** Mesleğin inceliklerini öğrenmeye başlar. Sözleşmeli bir eğitim sürecidir.
-3.  **Kalfa:** Artık kendi başına iş yapabilecek yetkinliktedir, ancak ustasının gözetimindedir.
-4.  **Usta ve Şed Kuşanma:** Ahlaki ve mesleki olgunluğa (kemalata) erişen kalfa, Ahi heyeti huzurunda sınava tabi tutulur. Başarılı olursa, dualar eşliğinde kendisine "Şed" (Kuşak) bağlanır.
-5.  **Pabucun Dama Atılması:** Kalitesiz üretim yapan ustanın pabucu dükkanın damına atılarak meslekten men edilirdi. Bu, tarihin ilk "Kalite Güvence" sistemidir.
-
----
-
-## 📂 Araştırma ve Eğitim Klasör Mimarisi
-
-Bu akademi, bilgiyi yedi temel katmanda sınıflandırmaktadır:
-
-- [**01- Felsefe ve Kökler**](01-felsefe-ve-kokenler/): Tasavvufi kökenler, Fütüvvetnameler ve insan inşası.
-- [**02- Ekonomi Politiği**](02-ekonomi-politigi/): Gedik sistemi, Narh (fiyat kontrolü) ve Orta Sandığı (mikrofinans).
-- [**03- Teşkilat Yapısı ve Sosyoloji**](03-teskilat-yapisi-ve-sosyoloji/): Bacıyan-ı Rum (kadın teşkilatı), eğitim hiyerarşisi ve ritüeller.
-- [**04- Modern İş Dünyasına Uyarlamalar**](04-modern-is-dunyasina-uyarlamalar/): ESG kriterleri, ISO/TSE kalite yönetimi ve CSR.
-- [**05- Tarihi Kaynaklar ve Menkibeler**](05-tarihi-kaynaklar-ve-menkibeler/): Kurucuların biyografileri ve ibretlik hikayeler.
-- [**06- Gelecek Vizyonu ve Projeksiyonlar**](06-gelecek-vizyonu-ve-projeksiyonlar/): Dijital Ahilik, AI etiği ve Blokzinciri entegrasyonu.
-- [**07- Vaka Analizleri ve Uygulamalar**](07-vaka-analizleri-ve-uygulamalar/): Modern kooperatifçilik ve dijital dönüşüm stratejileri.
-
----
-
-## 🕯️ Manifestolar ve Evrensel Prensipler
-
-Ahilik sisteminin çalışma ahlakı, yüzyıllar boyunca esnafın duvarlarını süsleyen şu değişmez kaidelerle yaşatılmıştır:
-
-* *"Harama bakma, haram yeme, haram içme."*
-* *"Doğru, sabırlı, dayanıklı ol. Yalan söyleme."*
-* *"Büyüklerinden önce söze başlama. Kimseyi kandırma."*
-* *"Kanaatkâr ol. Dünya malına tamah etme."*
-* *"İşini sev, işini iyi yap, ölçü ve tartıda adil ol."*
-* *"Kuvvetliyken affetmesini, hiddetliyken yumuşamasını bil."*
-
----
-
-## 🚀 Ahilik Akademisi Yol Haritası (Roadmap)
-
-### Faz 1: Temel İnşası (Tamamlandı)
-- [x] Temel literatür taraması ve felsefi altyapının dökümante edilmesi.
-- [x] Modern iş dünyası kavramlarıyla (ESG, CSR) kavramsal eşleştirme.
-
-### Faz 2: Stratejik Genişleme (Şu An)
-- [ ] **Dijital Ahilik Protokolü**: Akıllı sözleşmelerle yönetilen bir "Dijital Orta Sandığı" teknik mimarisinin tasarlanması.
-- [ ] **Ahi Etik Sertifikasyonu**: Girişimler ve şirketler için bir "Ahilik Standartları" rehberi oluşturulması.
-
-### Faz 3: Topluluk ve Eğitim
-- [ ] Interaktif "Ahi Mentorluk" ağının kurulması.
-- [ ] Üniversiteler ve STK'lar ile ortak vaka analizi çalışmaları.
-
----
-
-## 💡 Startup ve Şirketler İçin Hızlı Uygulama Rehberi
-
-Şirketinize bugün Ahi ruhu katmak için 3 basit adım:
-1. **Şeffaf Narh**: Fiyat politikanızı müşterilerinize maliyet ve kâr oranlarıyla dürüstçe açıklayın.
-2. **Dijital Orta Sandığı**: Çalışanlarınızın zor günleri (sağlık, eğitim vb.) için şirket içi bir yardımlaşma havuzu oluşturun.
-3. **Usta-Çırak Mentorluğu**: Kıdemli çalışanlarınızın, genç yeteneklere sadece teknik değil, etik liderlik yapmasını teşvik edin.
-
----
-
-## 🏛️ Ahilik Akademisi Müfredatı ve Derinleşme
-
-Ahilik yalnıza bir esnaf teşkilatı değil, bir "Hayat Okulu"dur. Akademimizde şu alanlarda derinlemesine çalışmalar yürütülmektedir:
-
-### 1. Mikrofinans ve Faizsiz Dayanışma
-Geleneksel Orta Sandığı modelinin modern "Fintech" araçlarıyla nasıl desentralize edilebileceği üzerine modeller geliştiriyoruz.
-
-### 2. Kalite Yönetimi (TSE-ISO Öncesi Standartlar)
-Tarihsel "Pabucun Dama Atılması" uygulamasının, bugünün "User Reviews" ve "Brand Reputation" algoritmalarına nasıl temel teşkil edebileceğini araştırıyoruz.
-
-### 3. Sosyal Sorumluluk ve Teavün
-Şirketlerin kâr maksimizasyonu yerine "toplumsal refah maksimizasyonu" odaklı bir yapıya nasıl dönüşebileceği üzerine stratejiler üretiyoruz.
-
----
-
-## 🛠️ Ahi Evran ve 32 Çeşit Sanat
-
-Ahi Evran, Anadolu'ya geldiğinde dağınık halde bulunan esnaf ve sanatkârları 32 farklı branşta örgütlemiştir. Bu örgütlenme, Osmanlı'nın kuruluşundaki ekonomik gücün temelini oluşturmuştur. Başlıca branşlar:
-*   **Debbağlık (Tabaklık):** Deri işleme sanatı. Ahi Evran'ın bizzat kendi mesleğidir.
-*   **Sarraçlık:** Deriden eyer ve koşum takımı yapımı.
-*   **Demircilik ve Bakırcılık:** Ordu için silah ve mutfak gereçleri üretimi.
-*   **Dokumacılık:** Anadolu kilim ve kumaşlarının markalaşması.
-*   **Dülgerlik ve Marangozluk:** Şehirlerin imarı.
-
-Bu 32 branşın her birinin kendi piri, kendi fütüvvetnamesi ve kendi etik kuralları vardı. Bu, tarihin ilk "Meslek Odaları Birliği"dir.
-
----
-
-## 🍽️ Ahi Sofrası: Paylaşım ve Sofra Adabı
-
-Ahilikte yemek yemek sadece biyolojik bir ihtiyaç değil, bir "kardeşlik ve tevazu" eğitimidir. Ahi sofrasının (Somat) bazı değişmez kuralları vardır:
-*   **Ekmek Çiğnememek:** Nimetin kırıntısına bile saygı duymak.
-*   **Sofrada Eşitlik:** Usta ile çırak aynı sofraya oturur, aynı yemeği kaşıklar. Bu, sınıfsal ayrımı ortadan kaldırır.
-*   **Tuz Hakkı:** Birinin tuzunu ekmeğini yemek, ona ömür boyu sadakat göstermeyi gerektirir.
-*   **Kapıyı Açık Tutmak:** Sofraya gelen yabancı veya yolcu, sorgusuz sualsiz baş köşeye oturtulur.
-
----
-
-## 🏰 Osmanlı'nın Kuruluşunda Ahilik (Şeyh Edebali ve Osman Gazi)
-
-Osmanlı İmparatorluğu'nun bir aşiretten devlete dönüşmesindeki en büyük güç, Ahilerdir. Osman Gazi'nin kayınpederi **Şeyh Edebali**, bir Ahi şeyhidir.
-*   **Askeri Güç:** "Alperen" ruhuyla Ahiler, gerektiğinde sınır boylarında savaşmış, gerektiğinde şehirlerin savunmasını üstlenmişlerdir.
-*   **Siyasi İstikrar:** Ahiler, fethedilen bölgelerde adaleti ve ekonomik düzeni sağlayarak halkın devlete olan bağlılığını pekiştirmişlerdir.
-*   **Lojistik Destek:** Ordunun silah, kıyafet ve gıda ihtiyacı Ahi loncaları tarafından "kalite ve uygun fiyat" garantisiyle karşılanmıştır.
-
----
-
-## 🤝 Katkıda Bulunmak
-
-Ahilik felsefesi paylaştıkça çoğalan bir hazinedir. Akademik makaleler, modern vaka analizleri veya teknik projeksiyonlarınızla depoya katkı sağlayabilirsiniz. 
-
-1. Repoyu çatallayın (Fork).
-2. Yeni bir çalışma dalı (branch) oluşturun: `git checkout -b narh-sistemi-analizi`
-3. İçeriğinizi kaynakça göstererek, akademik ve profesyonel bir dille ekleyin.
-4. Değişikliklerinizi commit edin ve Pull Request açın.
-
----
-
-## 📄 Lisans
-
-Bu akademi içeriği ve araştırmalar **MIT Lisansı** ile açık kaynak olarak sunulmaktadır. Ticaretin sadece bir hesap cüzdanı değil, bir karakter imtihanı olduğuna inanan herkes bu bilgileri özgürce kullanabilir ve geliştirebilir.
+[📄 Read the Paper](https://openaccess.thecvf.com/content/CVPR2023W/AgriVision/papers/Panda_Agronav_Autonomous_Navigation_Framework_for_Agricultural_Robots_and_Vehicles_Using_CVPRW_2023_paper.pdf)
 
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <img src="./figures/pipeline.png" alt="Pipeline" width="80%">
+  <br>
+  <em>Figure 1: Pipeline of the Agronav framework</em>
 </p>
+
+---
+
+## 🏗️ Project Structure
+
+```bash
+agronav/
+├── e2e_inference_image.py  # End-to-end inference script
+├── requirements.txt        # Python dependencies
+├── segmentation/           # Semantic segmentation module
+├── lineDetection/          # Semantic line detection module
+├── inference/              # Directory for inference inputs/outputs
+├── figures/                # Figures and assets
+└── data/                   # (Not tracked) Dataset directory
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+*   Python 3.8
+*   CUDA-compatible GPU (Recommended)
+
+### Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/bahattinyunus/agronav.git
+    cd agronav
+    ```
+
+2.  **Create a virtual environment (Optional but Recommended):**
+    ```bash
+    conda create -n agronav python=3.8
+    conda activate agronav
+    ```
+
+3.  **Install Dependencies:**
+    
+    First, install PyTorch (adjust `cu116` to your CUDA version):
+    ```bash
+    pip install torch==1.13.1+cu116 torchvision==0.14.1+cu116 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu116
+    ```
+
+    Then install the project requirements:
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+4.  **Install Modules:**
+    ```bash
+    # Install mmcv
+    pip install mmcv-full==1.7.1
+    
+    # Setup Segmentation
+    cd segmentation
+    pip install -v -e .
+    cd ..
+    
+    # Setup Line Detection
+    cd lineDetection/model/_cdht
+    python setup.py build
+    python setup.py install --user
+    cd ../../../
+    ```
+
+---
+
+## 🧠 Training
+
+### Semantic Segmentation
+1.  Download the **Agroscapes Segmentation dataset** and extract to `data/agronav/`.
+2.  Configure `segmentation/agronav.py` as needed.
+3.  Train:
+    ```bash
+    python segmentation/train-agronav.py
+    ```
+
+### Semantic Line Detection
+1.  Download the **AgroNav_LineDetection dataset**.
+2.  Prepare data:
+    ```bash
+    python lineDetection/data/prepare_data_NKL.py --root './data/agroNav_LineDetection' --save-dir './data/training/agroNav_LineDetection_resized_100_100' --fixsize 400
+    ```
+3.  Train:
+    ```bash
+    python lineDetection/train.py
+    ```
+
+---
+
+## 🧪 Inference
+
+Run end-to-end inference on your images:
+
+1.  Place images in `inference/input/`.
+2.  Download checkpoints to `segmentation/checkpoint/` and `lineDetection/checkpoint/`.
+3.  Run:
+    ```bash
+    python e2e_inference_image.py
+    ```
+4.  Results will be in `inference/output_centerline/`.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please read our [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to submit pull requests.
+
+## 📜 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🖊️ Citation
+
+If you use this code in your research, please cite:
+
+```bibtex
+@InProceedings{Panda_2023_CVPR,
+    author    = {Panda, Shivam K. and Lee, Yongkyu and Jawed, M. Khalid},
+    title     = {Agronav: Autonomous Navigation Framework for Agricultural Robots and Vehicles Using Semantic Segmentation and Semantic Line Detection},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+    month     = {June},
+    year      = {2023},
+    pages     = {6271-6280}
+}
+```
+
+### Acknowledgement
+Financial support from the US Department of Agriculture and UCLA-Amazon Science Hub for Humanity and Artificial Intelligence.
+
+<!-- ARAT-DYNAMICS-BRAND -->
+<p align="center">
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
